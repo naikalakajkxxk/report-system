@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Report Submission Panel -->
+    <div id="reportPanel" class="panel">
+      <div class="container">
+        <h1>Submit a Report</h1>
+        <div class="form-group">
+          <label>Select Category:</label>
+          <select id="categorySelect" class="form-control">
+            <option value="">Choose a category...</option>
+            <option value="RDM">RDM - Random Death Match</option>
+            <option value="VDM">VDM - Vehicle Death Match</option>
+            <option value="BUG">BUG - Bug Report</option>
+            <option value="PUBG">PUBG - PublicServer Issue</option>
+            <option value="QUESTION">QUESTION - Question</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message:</label>
+          <textarea id="reportMessage" class="form-control" placeholder="Write your report here..." maxlength="500"></textarea>
+          <small id="charCount">0/500</small>
+        </div>
+        <button class="btn btn-primary" id="submitBtn">Submit Report</button>
+        <button class="btn btn-secondary" id="closeReportBtn">Close</button>
+      </div>
+    </div>
+
+    <!-- Staff Dashboard -->
+    <div id="staffDashboard" class="panel">
+      <div class="container">
+        <h1>Staff Dashboard</h1>
+        <div class="dashboard-layout">
+          <div class="reports-list">
+            <h2>Reports</h2>
+            <div id="reportsList" class="list-container">
+              <!-- Reports will be loaded here -->
+            </div>
+          </div>
+          <div class="report-detail">
+            <div id="reportDetail" class="detail-container">
+              <p>Select a report to view details</p>
+            </div>
+          </div>
+          <div class="staff-panel">
+            <h3>Staff Tools</h3>
+            <div id="staffTools" class="tools-container">
+              <!-- Staff commands will be here -->
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-secondary" id="closeDashboardBtn">Close</button>
+      </div>
+    </div>
+
+    <!-- Give Perms Panel -->
+    <div id="givePermsPanel" class="panel">
+      <div class="container">
+        <h1>Give Staff Permissions</h1>
+        <div class="form-group">
+          <label>Steam ID / Steam Name:</label>
+          <input type="text" id="steamInput" class="form-control" placeholder="Enter Steam ID or name...">
+        </div>
+        <button class="btn btn-primary" id="continuePermsBtn">Continue</button>
+        <button class="btn btn-secondary" id="closePermsBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
